@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Login</title>
+  <link rel="stylesheet" href="style0.css">
+  <script>
+    function loginAdmin(e){
+      e.preventDefault();
+      const u = document.getElementById("username").value;
+      const p = document.getElementById("password").value;
+      if(u==="admin" && p==="1234"){
+        window.location.href="requests.html";
+      } else {
+        alert("Invalid credentials");
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Admin Login</h2>
+    <form onsubmit="loginAdmin(event)">
+      <label>Username</label>
+      <input type="text" id="username" required>
+      <label>Password</label>
+      <input type="password" id="password" required>
+      <button type="submit" >Login</button>
+    </form>
+  </div>
+</body>
+</html>

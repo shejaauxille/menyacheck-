@@ -1,0 +1,78 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.landing, .form-container, .dashboard {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  text-align: center;
+  max-width: 850px;
+  width: 100%;
+  position: relative; /* This is crucial for absolute positioning */
+}
+
+button, .admin-btn {
+  background: #0077ff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+button:hover, .admin-btn:hover {
+  background: #005fcc;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+input {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+/* Updated CSS for the Admin Login button */
+.admin-btn {
+  background: none; /* Remove background to make it a subtle link */
+  color: #0077ff; /* Keep the brand color */
+  position: absolute; /* Position it relative to the parent container */
+  top: 15px; /* Adjust top padding */
+  right: 15px; /* Place it in the top-right corner */
+  font-size: 0.9em;
+  font-weight: bold;
+  padding: 5px 10px; /* Make the padding smaller for a sleeker look */
+  border-radius: 5px;
+  transition: color 0.3s;
+}
+
+.admin-btn:hover {
+  background: transparent; /* Keep background transparent on hover */
+  color: #005fcc; /* Darken the text color on hover */
+}
