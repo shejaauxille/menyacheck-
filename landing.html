@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emergency Alert System</title>
+<link rel="stylesheet" href="style3.css">
+</head>
+<body>
+<div class="top-controls">
+    <button id="toggleTheme">🌙 Dark/Light</button>
+    <button id="readMode">🔊 Read</button>
+    <select id="langSelect">
+        <option value="en">English</option>
+        <option value="rw">Kinyarwanda</option>
+        <option value="fr">French</option>
+        <option value="sw">Swahili</option>
+    </select>
+</div>
+
+<div class="landing-container">
+    <div class="welcome-box">
+        <h1 data-translate="Welcome to Rwanda Emergency Alert System">Welcome to Rwanda Emergency Alert System</h1>
+        <p data-translate="This system allows you to quickly notify the nearest hospital in case of emergency. Simply click the button below to send an alert and request immediate help.">
+            This system allows you to quickly notify the nearest hospital in case of emergency. Simply click the button below to send an alert and request immediate help.
+        </p>
+        <button id="helpBtn" data-translate="Help Me!">Help Me!</button>
+    </div>
+</div>
+
+<script src="common.js"></script>
+<script>
+document.getElementById('helpBtn').addEventListener('click', () => {
+    window.location.href = "index2.html"; // redirect to emergency form
+});
+</script>
+</body>
+</html>
